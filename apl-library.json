@@ -1,0 +1,20 @@
+{
+  "name": "app",
+  "package": "app",
+  "version": "1.0.0",
+  "title": "مكتبة app للغة APL",
+  "description": "مكتبة app للغة APL. كلمات عربية للغة APL تلف حزمة app.",
+  "entry": "app_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "app"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "app"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-app"
+}
