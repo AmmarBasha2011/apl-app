@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة app للغة APL
 
 مكتبة app للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `app`.
